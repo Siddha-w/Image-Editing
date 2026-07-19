@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Processing Utility</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🖼️ Image Processing Utility</h1>
+        <p class="subtitle">Upload, Edit & Download Images</p>
+
+        <!-- Upload Section -->
+        <div class="upload-box">
+            <input type="file" id="upload" accept="image/*">
+        </div>
+
+        <!-- Image Preview -->
+        <div class="image-box">
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <div class="slider">
+                <label>Brightness</label>
+                <input
+                    type="range"
+                    id="brightness"
+                    min="0"
+                    max="200"
+                    value="100">
+            </div>
+
+            <div class="slider">
+                <label>Blur</label>
+                <input
+                    type="range"
+                    id="blur"
+                    min="0"
+                    max="10"
+                    value="0">
+            </div>
+
+            <div class="buttons">
+
+                <button id="grayscale">
+                    Grayscale
+                </button>
+
+                <button id="rotateLeft">
+                    Rotate Left
+                </button>
+
+                <button id="rotateRight">
+                    Rotate Right
+                </button>
+
+                <button id="reset">
+                    Reset
+                </button>
+
+                <button id="download">
+                    Download
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
